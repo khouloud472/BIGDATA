@@ -1,0 +1,296 @@
+[
+    {
+        "ts": "2025-11-15 02:56:53",
+        "source": "https://www.bbc.com/news/world",
+        "headline": "Trump says he will take legal action against BBC over Panorama edit",
+        "region": "US & Canada",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 02:57:30",
+        "source": "https://www.cnn.com/world",
+        "headline": "Russian drone strikes Kyiv, six dead",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 02:58:10",
+        "source": "https://www.theguardian.com/world",
+        "headline": "Court finds mining firm responsible for disaster in Brazil",
+        "region": "Latin America",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 02:58:55",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "Tanzania president promises investigation into election protest deaths",
+        "region": "Africa",
+        "predicted_impact": "unknown"
+    },
+    {
+        "ts": "2025-11-15 02:59:10",
+        "source": "https://www.nytimes.com/section/world",
+        "headline": "US agrees deal to slash Swiss tariffs on key products",
+        "region": "US & Canada",
+        "predicted_impact": "oil_down"
+    },
+    {
+        "ts": "2025-11-15 03:00:00",
+        "source": "https://www.theguardian.com/world",
+        "headline": "US president announces sanctions against Iran’s oil industry",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:01:20",
+        "source": "https://www.bbc.com/news/world",
+        "headline": "China’s increasing control over rare earths puts global markets in flux",
+        "region": "Asia",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:02:10",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "Elections in Venezuela lead to instability, oil price spikes expected",
+        "region": "Latin America",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:03:00",
+        "source": "https://www.reuters.com/world/",
+        "headline": "OPEC announces production cuts, global oil supply affected",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:05:00",
+        "source": "https://www.cnn.com/world",
+        "headline": "US imposes tariffs on European steel, impact on global metals",
+        "region": "US & Canada",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:06:20",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "European Union agrees to phase out coal, pushing energy prices up",
+        "region": "Europe",
+        "predicted_impact": "energy_up"
+    },
+    {
+        "ts": "2025-11-15 03:07:00",
+        "source": "https://www.theguardian.com/world",
+        "headline": "Tensions rise in South China Sea as US military increases presence",
+        "region": "Asia",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:10:30",
+        "source": "https://www.nytimes.com/section/world",
+        "headline": "Drought in Brazil’s agricultural heartland threatens global food prices",
+        "region": "Latin America",
+        "predicted_impact": "food_up"
+    },
+    {
+        "ts": "2025-11-15 03:11:00",
+        "source": "https://www.bbc.com/news/world",
+        "headline": "Global copper supply to tighten after Chilean mining disaster",
+        "region": "South America",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:12:30",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "Russia increases gas exports to China, affecting European energy prices",
+        "region": "Europe",
+        "predicted_impact": "gas_up"
+    },
+    {
+        "ts": "2025-11-15 03:15:10",
+        "source": "https://www.cnn.com/world",
+        "headline": "India’s growing demand for energy pushes coal production to new highs",
+        "region": "Asia",
+        "predicted_impact": "energy_up"
+    },
+    {
+        "ts": "2025-11-15 03:17:20",
+        "source": "https://www.reuters.com/world/",
+        "headline": "Middle East conflict escalates, global oil production affected",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:18:50",
+        "source": "https://www.theguardian.com/world",
+        "headline": "South Africa promises to protect its mining industry amidst global commodity shortages",
+        "region": "Africa",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 02:56:53",
+        "source": "https://www.bbc.com/news/world",
+        "headline": "Trump says he will take legal action against BBC over Panorama edit",
+        "region": "US & Canada",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 02:57:30",
+        "source": "https://www.cnn.com/world",
+        "headline": "Russian drone strikes Kyiv, six dead",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 02:58:10",
+        "source": "https://www.theguardian.com/world",
+        "headline": "Court finds mining firm responsible for disaster in Brazil",
+        "region": "Latin America",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 02:58:55",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "Tanzania president promises investigation into election protest deaths",
+        "region": "Africa",
+        "predicted_impact": "unknown"
+    },
+    {
+        "ts": "2025-11-15 02:59:10",
+        "source": "https://www.nytimes.com/section/world",
+        "headline": "US agrees deal to slash Swiss tariffs on key products",
+        "region": "US & Canada",
+        "predicted_impact": "oil_down"
+    },
+    {
+        "ts": "2025-11-15 03:00:00",
+        "source": "https://www.theguardian.com/world",
+        "headline": "US president announces sanctions against Iran’s oil industry",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:01:20",
+        "source": "https://www.bbc.com/news/world",
+        "headline": "China’s increasing control over rare earths puts global markets in flux",
+        "region": "Asia",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:02:10",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "Elections in Venezuela lead to instability, oil price spikes expected",
+        "region": "Latin America",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:03:00",
+        "source": "https://www.reuters.com/world/",
+        "headline": "OPEC announces production cuts, global oil supply affected",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:05:00",
+        "source": "https://www.cnn.com/world",
+        "headline": "US imposes tariffs on European steel, impact on global metals",
+        "region": "US & Canada",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:06:20",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "European Union agrees to phase out coal, pushing energy prices up",
+        "region": "Europe",
+        "predicted_impact": "energy_up"
+    },
+    {
+        "ts": "2025-11-15 03:07:00",
+        "source": "https://www.theguardian.com/world",
+        "headline": "Tensions rise in South China Sea as US military increases presence",
+        "region": "Asia",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:10:30",
+        "source": "https://www.nytimes.com/section/world",
+        "headline": "Drought in Brazil’s agricultural heartland threatens global food prices",
+        "region": "Latin America",
+        "predicted_impact": "food_up"
+    },
+    {
+        "ts": "2025-11-15 03:11:00",
+        "source": "https://www.bbc.com/news/world",
+        "headline": "Global copper supply to tighten after Chilean mining disaster",
+        "region": "South America",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:12:30",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "Russia increases gas exports to China, affecting European energy prices",
+        "region": "Europe",
+        "predicted_impact": "gas_up"
+    },
+    {
+        "ts": "2025-11-15 03:15:10",
+        "source": "https://www.cnn.com/world",
+        "headline": "India’s growing demand for energy pushes coal production to new highs",
+        "region": "Asia",
+        "predicted_impact": "energy_up"
+    },
+    {
+        "ts": "2025-11-15 03:17:20",
+        "source": "https://www.reuters.com/world/",
+        "headline": "Middle East conflict escalates, global oil production affected",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:18:50",
+        "source": "https://www.theguardian.com/world",
+        "headline": "South Africa promises to protect its mining industry amidst global commodity shortages",
+        "region": "Africa",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:20:15",
+        "source": "https://www.reuters.com/world/",
+        "headline": "US military tensions in the Middle East causes spike in oil prices",
+        "region": "Middle East",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:23:30",
+        "source": "https://www.theguardian.com/world",
+        "headline": "Global wheat shortage worsens after severe droughts in the US",
+        "region": "US & Canada",
+        "predicted_impact": "food_up"
+    },
+    {
+        "ts": "2025-11-15 03:25:00",
+        "source": "https://www.aljazeera.com/news/",
+        "headline": "Germany pledges to reduce reliance on Russian gas, impacting energy prices",
+        "region": "Europe",
+        "predicted_impact": "energy_up"
+    },
+    {
+        "ts": "2025-11-15 03:27:00",
+        "source": "https://www.reuters.com/world/",
+        "headline": "Brazil’s oil reserves impacted by oil spill, global market shake-up expected",
+        "region": "Latin America",
+        "predicted_impact": "oil_up"
+    },
+    {
+        "ts": "2025-11-15 03:30:00",
+        "source": "https://www.cnn.com/world",
+        "headline": "EU faces economic crisis due to supply chain disruptions from the Middle East",
+        "region": "Europe",
+        "predicted_impact": "metals_up"
+    },
+    {
+        "ts": "2025-11-15 03:32:20",
+        "source": "https://www.nytimes.com/section/world",
+        "headline": "China increases tariffs on US agricultural products, food prices set to rise",
+        "region": "Asia",
+        "predicted_impact": "food_up"
+    }
+]
